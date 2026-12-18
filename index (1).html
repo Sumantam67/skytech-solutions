@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkyTech Solutions delivers web development, software solutions, AI automation and construction technology.">
+  <meta name="theme-color" content="#101b3b">
+  <title>SkyTech Solutions | Innovate Today. Build Tomorrow.</title>
+  <style>
+    :root{--navy:#101b3b;--navy2:#172957;--red:#e63946;--ink:#172033;--muted:#65718a;--light:#f4f7fc;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    header{background:rgba(16,27,59,.97);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #07112b22}
+    .nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.2rem;font-weight:800;letter-spacing:.3px;display:flex;align-items:center;gap:10px}
+    .logo{width:38px;height:38px;border-radius:10px;background:var(--red);display:grid;place-items:center;font-weight:900;font-size:1.15rem}
+    nav{display:flex;gap:25px;align-items:center;font-size:.94rem}
+    nav a{color:#e8edfa}nav a:hover{color:#ff8790}
+    .nav-cta,.btn{display:inline-block;background:var(--red);color:#fff;padding:11px 19px;border-radius:8px;font-weight:700}
+    .hero{background:radial-gradient(circle at 80% 20%,#314a85 0,transparent 34%),linear-gradient(120deg,#101b3b,#172957);color:#fff;padding:94px 0 100px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+    .eyebrow{color:#ff9ca3;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+    h1{font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.08;margin:14px 0 20px;letter-spacing:-1.5px}
+    .hero p{color:#d9e2f7;font-size:1.1rem;max-width:620px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .btn-outline{display:inline-block;border:1px solid #aebcdd;color:#fff;padding:10px 19px;border-radius:8px;font-weight:700}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff2c;border-radius:20px;padding:28px;backdrop-filter:blur(6px)}
+    .hero-card .symbol{font-size:3.5rem;color:#ff8790}
+    .hero-card h3{font-size:1.35rem;margin:8px 0}
+    .hero-card p{font-size:.98rem;margin:0}
+    section{padding:76px 0}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+    .section-head .eyebrow{color:var(--red)}
+    h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.2;margin:9px 0 12px;color:var(--navy)}
+    .section-head p,.muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{padding:26px;border:1px solid #e5eaf3;border-radius:15px;background:#fff;box-shadow:0 8px 28px #182b5010}
+    .card-icon{width:48px;height:48px;border-radius:12px;background:#fff0f1;color:var(--red);display:grid;place-items:center;font-size:1.45rem;margin-bottom:16px}
+    .card h3{margin:0 0 8px;color:var(--navy)}
+    .card p{margin:0;color:var(--muted);font-size:.95rem}
+    .about{background:var(--light)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .about-panel{background:var(--navy);color:#fff;padding:34px;border-radius:18px}
+    .about-panel h3{font-size:1.5rem;margin-top:0}
+    .checks{padding:0;list-style:none}
+    .checks li{margin:12px 0;color:#e2e9fa}
+    .checks li:before{content:"✓";color:#ff8790;font-weight:bold;margin-right:10px}
+    .product{background:#fff}
+    .product-box{background:linear-gradient(120deg,#101b3b,#233b70);color:#fff;border-radius:20px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:28px}
+    .product-box h2{color:#fff}.product-box p{color:#d9e2f7;max-width:680px}
+    .contact{background:var(--light)}
+    .contact-box{background:#fff;border:1px solid #e4eaf4;border-radius:18px;padding:34px;text-align:center;max-width:760px;margin:auto}
+    footer{background:#0b1430;color:#d5def1;padding:28px 0}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.9rem}
+    .footer-row strong{color:#fff}
+    @media(max-width:800px){nav{gap:12px;font-size:.85rem}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:70px 0}.cards{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav{width:100%;flex-wrap:wrap}.nav-cta{display:none}.cards{grid-template-columns:1fr}section{padding:58px 0}.product-box{padding:26px;display:block}.hero-card{padding:22px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="logo">S</span><span>SKYTECH SOLUTIONS</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#products">Our Focus</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Get in Touch</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Technology • Software • Innovation</div>
+          <h1>Innovate Today.<br>Build Tomorrow.</h1>
+          <p>SkyTech Solutions helps businesses move forward with modern websites, practical software, AI-powered workflows and digital solutions designed around real-world needs.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#services">Explore Our Services</a>
+            <a class="btn-outline" href="#about">Discover SkyTech</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="symbol">✦</div>
+          <h3>Ideas into digital solutions</h3>
+          <p>From your first website to business software, our focus is on useful technology, simple experiences and continuous improvement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">What We Do</div>
+          <h2>Technology that moves your business forward</h2>
+          <p>Flexible digital services for startups, small businesses and growing teams.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="card-icon">⌘</div><h3>Website Development</h3><p>Responsive business websites and landing pages that help your brand build a professional online presence.</p></article>
+          <article class="card"><div class="card-icon">▣</div><h3>Software & App Solutions</h3><p>Practical web and mobile software concepts designed to simplify everyday business operations.</p></article>
+          <article class="card"><div class="card-icon">✧</div><h3>AI & Automation</h3><p>Explore AI-assisted workflows that reduce repetitive work and help teams work more efficiently.</p></article>
+          <article class="card"><div class="card-icon">▤</div><h3>Construction Technology</h3><p>Digital tools for construction workflows such as site reporting, material tracking and project coordination.</p></article>
+          <article class="card"><div class="card-icon">◈</div><h3>Business Dashboards</h3><p>Clear dashboard concepts that bring important business information together in one place.</p></article>
+          <article class="card"><div class="card-icon">◎</div><h3>IT Support & Consulting</h3><p>Guidance to help identify suitable digital tools and plan the next step in your technology journey.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <div class="eyebrow">About SkyTech</div>
+          <h2>Technology made practical and accessible</h2>
+          <p class="muted">SkyTech Solutions is an emerging technology initiative focused on creating useful digital experiences for businesses. We believe technology should solve real problems, be easy to use and grow with the people who depend on it.</p>
+          <p class="muted">Our approach is simple: understand the need, plan a practical solution and keep improving it.</p>
+        </div>
+        <div class="about-panel">
+          <h3>Our working principles</h3>
+          <ul class="checks">
+            <li>Simple, user-friendly digital experiences</li>
+            <li>Solutions shaped around business needs</li>
+            <li>Responsible use of AI and technology</li>
+            <li>Continuous learning and improvement</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="product" id="products">
+      <div class="container">
+        <div class="product-box">
+          <div>
+            <div class="eyebrow">Our Focus</div>
+            <h2>Digital tools for construction teams</h2>
+            <p>We are exploring construction-focused software ideas for site teams, including daily progress reporting, material inventory, bar bending schedules and workforce coordination.</p>
+          </div>
+          <a class="btn" href="#contact">Discuss an Idea</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Contact</div>
+          <h2>Have a project or an idea?</h2>
+          <p>Tell us what you want to build. We can discuss a suitable digital starting point for your business.</p>
+        </div>
+        <div class="contact-box">
+          <h3>Let’s build something useful.</h3>
+          <p class="muted">Add your official business email address and phone number here before sharing this website with customers.</p>
+          <p><strong>SkyTech Solutions</strong><br>India</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div><strong>SKYTECH SOLUTIONS</strong><br>Innovate Today. Build Tomorrow.</div>
+      <div>© <span id="year"></span> SkyTech Solutions. All rights reserved.</div>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
